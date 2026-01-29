@@ -1,0 +1,12 @@
+{
+  "name": "robot",
+  "version": "1.0.0",
+  "description": "Robot project",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
